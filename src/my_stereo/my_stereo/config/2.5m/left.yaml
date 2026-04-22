@@ -1,0 +1,26 @@
+image_width: 1280
+image_height: 720
+camera_name: narrow_stereo/left
+camera_matrix:
+  rows: 3
+  cols: 3
+  data: [802.66144,   0.     , 642.5497 ,
+           0.     , 803.12525, 316.10201,
+           0.     ,   0.     ,   1.     ]
+distortion_model: plumb_bob
+distortion_coefficients:
+  rows: 1
+  cols: 5
+  data: [0.064274, -0.081934, -0.000092, -0.001042, 0.000000]
+rectification_matrix:
+  rows: 3
+  cols: 3
+  data: [ 0.99968668,  0.02385814, -0.00757214,
+         -0.02389003,  0.99970598, -0.00414919,
+          0.00747092,  0.00432879,  0.99996272]
+projection_matrix:
+  rows: 3
+  cols: 4
+  data: [850.35139,   0.     , 651.83663,   0.     ,
+           0.     , 850.35139, 319.69411,   0.     ,
+           0.     ,   0.     ,   1.     ,   0.     ]
